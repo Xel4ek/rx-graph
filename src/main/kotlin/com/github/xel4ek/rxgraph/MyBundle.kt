@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.xel4ek.rxgraph
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
